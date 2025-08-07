@@ -1,0 +1,37 @@
+{% extends 'base.html' %} {% block nav %} {% endblock nav %} {% block content %}
+<!-- Hero Section -->
+<div style="padding: 60px; background-color: #4facfe; color: white">
+  <h1 style="font-size: 48px; margin: 0">Welcome to My Site</h1>
+  <p style="font-size: 20px; margin: 10px 0 30px">
+    A simple landing page with inline CSS
+  </p>
+  <a
+    href="#"
+    style="
+      background-color: white;
+      color: #4facfe;
+      padding: 12px 25px;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+    "
+  >
+    Get Started
+  </a>
+</div>
+
+<!-- Content Section -->
+<div style="padding: 40px">
+  <h2 style="margin-bottom: 20px">About Us</h2>
+  <p style="max-width: 600px; margin: auto; line-height: 1.6">
+    We create simple and beautiful web pages. This is an example of a landing
+    page using only inline CSS, which is great for testing or very small
+    projects.
+  </p>
+</div>
+
+{% endblock content %} {% block footer %}<!-- Footer -->
+<div style="padding: 20px; background-color: #333; color: white">
+  © 2025 My Website - All Rights Reserved
+</div>
+{% endblock footer %}

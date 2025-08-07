@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Register</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+      }
+      .error {
+        color: red;
+        font-size: 14px;
+        display: none;
+      }
+      .valid {
+        border: 2px solid green;
+      }
+      .invalid {
+        border: 2px solid red;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Register Form (JS Validation)</h2>
+
+    <form id="registerForm">
+      <label>Username</label><br />
+      <input
+        type="text"
+        id="username"
+        name="username"
+        placeholder="Enter username"
+      /><br />
+      <small class="error" id="usernameError"
+        >Username must be at least 3 characters</small
+      ><br /><br />
+
+      <label>Email</label><br />
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Enter email"
+      /><br />
+      <small class="error" id="emailError">Enter a valid email address</small
+      ><br /><br />
+
+      <label>Password</label><br />
+      <input
+        type="password"
+        id="password"
+        name="password"
+        placeholder="Enter password"
+      /><br />
+      <small class="error" id="passwordError"
+        >Password must be 6+ chars, contain a number & letter</small
+      ><br /><br />
+
+      <button type="submit" disabled>Register</button>
+    </form>
+
+    <script src="{{ url_for('static', filename='js/formValidation.js') }}"></script>
+  </body>
+</html>
